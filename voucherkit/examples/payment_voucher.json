@@ -1,0 +1,30 @@
+[
+  {
+    "organisation": "Example Foundation",
+    "voucher_no": "PV-2026-001",
+    "date": "2026-12-30",
+    "payee": "Bright Print Services Ltd",
+    "payment_method": "Bank transfer",
+    "reference": "INV-4471",
+    "currency": "NGN",
+    "narration": "Printing of annual report booklets (500 copies) and delivery to the head office.",
+    "prepared_by": "A. Account Officer",
+    "checked_by": "B. Finance Lead",
+    "approved_by": "C. Director",
+    "lines": [
+      {"account": "5100", "description": "Printing of annual report booklets (500 copies)", "amount": "450,000.00"},
+      {"account": "5110", "description": "Delivery to head office", "amount": 25000}
+    ]
+  },
+  {
+    "organisation": "Example Foundation",
+    "voucher_no": "PV-2026-002",
+    "date": "2026-12-31",
+    "payee": "City Venue Hire",
+    "payment_method": "Cheque",
+    "reference": "Cheque 004512",
+    "lines": [
+      {"account": "5300", "description": "Hall hire for community workshop", "amount": 120000}
+    ]
+  }
+]
